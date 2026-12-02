@@ -19,7 +19,7 @@ Projeto acadêmico de desenvolvimento web (HTML, CSS e JavaScript puros, sem fra
 |---|---|
 | Cartões | Seção "Destinos em destaque" (`#destinos`), 10 destinos gerados a partir de `destinos.js` |
 | Informações do destino | Janela de detalhes (`<dialog>`): sobre, melhor época, como chegar, duração, clima, o que fazer e dica |
-| Opções de hotéis | Dois hotéis (fictícios) por destino, na janela de detalhes, com tipo, faixa de preço e comodidades |
+| Opções de hotéis | Dois hotéis reais por destino, na janela de detalhes, com tipo, faixa de preço e comodidades |
 | Abas de pesquisa | Painel com abas Destinos / Passeios / Hospedagem no topo (`.search-box`) |
 | Seção de contato com formulário | `#contato`, com validação em JavaScript |
 | Carrossel | Seção "Galeria de paisagens" (`#galeria`), um slide por destino |
@@ -176,7 +176,7 @@ Depois, abra um *pull request* no GitHub e faça o *merge* na `main`.
 
 - As cinco fotografias originais foram fornecidas pelo autor apenas para fins educacionais. Antes de uso público, é preciso confirmar a origem e a licença de cada uma e incluir os créditos. A foto do Pantanal tem resolução baixa (739 × 415 px).
 - Os cinco destinos novos usam **ilustrações originais em SVG**, não fotografias. Podem ser trocadas por fotos reais ajustando o campo `img` em `destinos.js`.
-- Os **hotéis são exemplos fictícios**: não existem, não têm preço nem disponibilidade. Substitua por hospedagens reais antes de qualquer uso público.
+- Os **hotéis são reais**, escolhidos a partir de guias de viagem e blogs de turismo (não dos sites dos próprios hotéis). Algumas fontes são antigas. As faixas de preço ($, $$, $$$) são aproximadas e o projeto não mostra valores em reais. Confira dados, preços e disponibilidade nos sites oficiais antes de reservar. O projeto não tem vínculo com nenhuma das hospedagens.
 - As informações dos destinos (épocas, distâncias, atrações) são resumos gerais e devem ser conferidas em fontes oficiais antes de uma viagem real.
 - Formulários de contato, login e cadastro não enviam dados a nenhum servidor.
 - Os dados de e-mail e telefone são fictícios.

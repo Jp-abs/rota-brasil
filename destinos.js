@@ -21,9 +21,10 @@
    - epoca, chegar, duracao, clima, fazer[], dica
    - hoteis[]    nome, tipo, faixa, desc, itens[]
 
-   ATENÇÃO: os hotéis são EXEMPLOS FICTÍCIOS, criados para este
-   projeto acadêmico. Substitua por hospedagens reais (e confira
-   preços e disponibilidade) antes de qualquer uso público.
+   Os hotéis são hospedagens reais, escolhidas a partir de guias de
+   viagem. As faixas de preço ($, $$, $$$) são aproximadas: confira
+   preços, disponibilidade e dados atuais no site oficial de cada
+   hospedagem antes de reservar.
    ========================================================== */
 window.DESTINOS = [
   {
@@ -53,18 +54,18 @@ window.DESTINOS = [
     dica: "Reserve voo e hospedagem com bastante antecedência: a procura é alta e a oferta de quartos é limitada.",
     hoteis: [
       {
-        nome: "Pousada Vento do Atol",
+        nome: "Pousada Maravilha",
         tipo: "Pousada",
         faixa: "$$$",
-        desc: "Quartos com varanda voltada para o mar, café da manhã regional e traslado do aeroporto.",
-        itens: ["Café da manhã", "Traslado", "Wi-Fi"]
+        desc: "Uma das pousadas mais conhecidas da ilha, no fim da rodovia, perto da Baía do Sueste.",
+        itens: ["Perto da Baía do Sueste"]
       },
       {
-        nome: "Casa Mar de Dentro",
+        nome: "Pousada do Vale",
         tipo: "Pousada",
         faixa: "$$",
-        desc: "Opção simples e acolhedora perto da vila, com fácil acesso a restaurantes e a passeios.",
-        itens: ["Café da manhã", "Ar-condicionado"]
+        desc: "Pousada com 11 suítes, inaugurada em 2016, a uma curta caminhada da Vila dos Remédios.",
+        itens: ["11 suítes", "Perto da Vila dos Remédios"]
       }
     ]
   },
@@ -95,18 +96,18 @@ window.DESTINOS = [
     dica: "Consulte as regras de visitação do parque antes de ir: o acesso a algumas trilhas depende de ingresso, agendamento ou guia credenciado.",
     hoteis: [
       {
-        nome: "Pousada Cerrado Vivo",
-        tipo: "Pousada",
-        faixa: "$$",
-        desc: "Chalés cercados por jardim de plantas do Cerrado, com café da manhã de frutas da região.",
-        itens: ["Café da manhã", "Estacionamento", "Wi-Fi"]
+        nome: "Pousada Inácia",
+        tipo: "Pousada de luxo",
+        faixa: "$$$",
+        desc: "Pousada em zona rural, entre Alto Paraíso e São Jorge, com piscinas (uma delas termal), banho turco e camas king-size. As reservas são feitas pelo WhatsApp e pelo Instagram.",
+        itens: ["Piscina termal", "Banho turco", "Parquinho infantil"]
       },
       {
-        nome: "Albergue das Quedas",
-        tipo: "Albergue",
-        faixa: "$",
-        desc: "Quartos compartilhados e privativos, cozinha coletiva e ponto de encontro de trilheiros.",
-        itens: ["Cozinha coletiva", "Quartos privativos"]
+        nome: "Pousada Recanto da Grande Paz",
+        tipo: "Pousada",
+        faixa: "$$",
+        desc: "Pousada perto do centro de Alto Paraíso, com piscina e jardins amplos. O chalé mais barato tem ventilador de teto, sem ar-condicionado.",
+        itens: ["Piscina", "Jardins", "Área de redes"]
       }
     ]
   },
@@ -138,18 +139,18 @@ window.DESTINOS = [
     dica: "Use roupas leves de manga longa, repelente e capa de chuva, e contrate sempre guias e operadores credenciados.",
     hoteis: [
       {
-        nome: "Lodge Igarapé Verde",
+        nome: "Juma Lodge",
         tipo: "Lodge na floresta",
         faixa: "$$$",
-        desc: "Chalés sobre palafitas à beira de um igarapé, com refeições regionais e passeios guiados.",
-        itens: ["Refeições", "Passeios guiados", "Barco"]
+        desc: "Eco-lodge de luxo em Autazes, na região de Manaus, com bangalôs sobre palafitas no lago e varandas privativas.",
+        itens: ["Bangalôs sobre palafitas", "Varanda privativa", "Passeios guiados"]
       },
       {
-        nome: "Hotel Praça do Teatro",
+        nome: "Hotel Saint Paul Manaus",
         tipo: "Hotel",
         faixa: "$$",
-        desc: "Hotel no centro de Manaus, a pé do Teatro Amazonas, com ar-condicionado e café da manhã.",
-        itens: ["Café da manhã", "Ar-condicionado", "Wi-Fi"]
+        desc: "Hotel no Centro de Manaus, a cerca de duas quadras do Teatro Amazonas, com 70 quartos com ar-condicionado.",
+        itens: ["Piscina", "Academia", "Wi-Fi", "Restaurante 24 h"]
       }
     ]
   },
@@ -180,18 +181,18 @@ window.DESTINOS = [
     dica: "Use calçado fechado e confortável: as ruas são de pedra e têm ladeiras íngremes, o que dificulta o passeio para quem tem mobilidade reduzida.",
     hoteis: [
       {
-        nome: "Pousada Casarão Barroco",
-        tipo: "Pousada",
+        nome: "Grande Hotel de Ouro Preto",
+        tipo: "Hotel",
         faixa: "$$",
-        desc: "Casarão antigo restaurado no centro histórico, com quartos amplos e café mineiro.",
-        itens: ["Café da manhã", "Wi-Fi"]
+        desc: "Hotel central com projeto de Oscar Niemeyer, piscina e restaurante com vista da cidade. Tem quartos para famílias de até 5 pessoas.",
+        itens: ["Piscina", "Restaurante com vista", "Quartos para famílias"]
       },
       {
-        nome: "Hostel Ladeira",
-        tipo: "Albergue",
+        nome: "Pouso do Chico Rey",
+        tipo: "Pousada",
         faixa: "$",
-        desc: "Quartos compartilhados com bom preço, a poucos minutos a pé da Praça Tiradentes.",
-        itens: ["Cozinha coletiva", "Wi-Fi"]
+        desc: "Pousada em casarão de estilo colonial, na parte alta do centro histórico, com jardim e piscina externa.",
+        itens: ["Piscina", "Jardim", "Café da manhã"]
       }
     ]
   },
@@ -222,18 +223,18 @@ window.DESTINOS = [
     dica: "A maior parte dos passeios é organizada por pousadas e fazendas, que cuidam de hospedagem, refeições e saídas guiadas. Escolha operadores credenciados.",
     hoteis: [
       {
-        nome: "Fazenda-Pousada Tuiuiú",
-        tipo: "Fazenda-pousada",
+        nome: "Pousada Piuval",
+        tipo: "Pousada",
         faixa: "$$$",
-        desc: "Hospedagem em fazenda tradicional, com safáris fotográficos, refeições caseiras e piscina.",
-        itens: ["Refeições", "Passeios guiados", "Piscina"]
+        desc: "Pousada no início da Transpantaneira, em Poconé, com piscina, quartos com ar-condicionado e passeios a cavalo, de bicicleta e de barco.",
+        itens: ["Piscina", "Ar-condicionado", "Playground"]
       },
       {
-        nome: "Pousada Beira-Rio",
-        tipo: "Pousada",
-        faixa: "$$",
-        desc: "Pousada simples às margens do rio, com passeios de barco e observação de aves.",
-        itens: ["Café da manhã", "Passeios de barco"]
+        nome: "Santa Rosa Pantanal Hotel",
+        tipo: "Hotel boutique",
+        faixa: "$$$",
+        desc: "Hotel boutique em Porto Jofre, perto do Parque Estadual Encontro das Águas, com 23 chalés-suíte e píer.",
+        itens: ["Piscina", "Sala de estar", "Passeios"]
       }
     ]
   },
@@ -264,18 +265,18 @@ window.DESTINOS = [
     dica: "Leve chapéu, óculos escuros e protetor solar: a areia clara reflete bastante o sol. Faça os passeios com guias credenciados.",
     hoteis: [
       {
-        nome: "Pousada Dunas Brancas",
-        tipo: "Pousada",
+        nome: "Porto Preguiças Resort",
+        tipo: "Resort",
         faixa: "$$",
-        desc: "Pousada em Barreirinhas com piscina, café da manhã e saídas organizadas para as lagoas.",
-        itens: ["Café da manhã", "Piscina", "Passeios"]
+        desc: "Resort às margens do Rio Preguiças, a cerca de 3 km do centro de Barreirinhas, com quartos amplos e café da manhã incluso.",
+        itens: ["Piscinas", "Ar-condicionado", "Café da manhã", "Restaurante"]
       },
       {
-        nome: "Pousada Brisa das Lagoas",
+        nome: "Pousada Lins",
         tipo: "Pousada",
         faixa: "$",
-        desc: "Opção econômica, com quartos simples e ventilados, perto do centro e do porto dos barcos.",
-        itens: ["Café da manhã", "Ventilador"]
+        desc: "Pousada econômica em Barreirinhas, perto dos restaurantes da orla e das agências de passeio.",
+        itens: ["Ar-condicionado", "Piscina"]
       }
     ]
   },
@@ -306,18 +307,18 @@ window.DESTINOS = [
     dica: "O trajeto principal do lado brasileiro é pavimentado e tem passarelas. Para visitar o lado argentino, leve documento de identidade válido e confira as regras da fronteira.",
     hoteis: [
       {
-        nome: "Hotel Mirante das Águas",
-        tipo: "Hotel",
-        faixa: "$$",
-        desc: "Hotel perto da estrada das Cataratas, com piscina, café da manhã e transporte ao parque sob consulta.",
-        itens: ["Café da manhã", "Piscina", "Wi-Fi"]
+        nome: "Belmond Hotel das Cataratas",
+        tipo: "Hotel de luxo",
+        faixa: "$$$",
+        desc: "Único hotel dentro do Parque Nacional do Iguaçu, no lado brasileiro, com acesso antecipado às trilhas e aos mirantes.",
+        itens: ["Piscina aquecida", "Spa", "Academia", "Quadra de tênis"]
       },
       {
-        nome: "Pousada Três Fronteiras",
-        tipo: "Pousada",
-        faixa: "$",
-        desc: "Pousada simples e familiar no centro, perto da rodoviária e de restaurantes.",
-        itens: ["Café da manhã", "Ar-condicionado"]
+        nome: "Rafain Palace Hotel & Convention Center",
+        tipo: "Hotel",
+        faixa: "$$",
+        desc: "Hotel com 270 apartamentos e grande área verde, apontado em guias como bom custo-benefício.",
+        itens: ["Três piscinas", "Spa", "Academia", "Espaço infantil"]
       }
     ]
   },
@@ -348,18 +349,18 @@ window.DESTINOS = [
     dica: "Compre com antecedência os ingressos do Pão de Açúcar e do Corcovado, evite os horários de pico e cuide dos pertences em locais cheios.",
     hoteis: [
       {
-        nome: "Hotel Orla Carioca",
+        nome: "Copacabana Palace",
         tipo: "Hotel",
         faixa: "$$$",
-        desc: "Hotel de frente para a praia, com piscina na cobertura, academia e café da manhã completo.",
-        itens: ["Café da manhã", "Piscina", "Academia"]
+        desc: "Hotel clássico de Copacabana, com 239 apartamentos e suítes, piscina, spa e o Teatro Copacabana Palace.",
+        itens: ["Piscina", "Spa", "Academia", "Quadra de tênis"]
       },
       {
-        nome: "Pousada Bairro Antigo",
-        tipo: "Pousada",
-        faixa: "$$",
-        desc: "Pousada em casarão no bairro de Santa Teresa, com ambiente tranquilo e vista parcial da cidade.",
-        itens: ["Café da manhã", "Wi-Fi"]
+        nome: "Santa Teresa Hotel RJ – MGallery",
+        tipo: "Hotel",
+        faixa: "$$$",
+        desc: "Hotel em Santa Teresa instalado em uma antiga fazenda de café de 1850, com 44 quartos e piscina voltada para a Baía de Guanabara.",
+        itens: ["Piscina", "Spa", "Restaurante"]
       }
     ]
   },
@@ -390,18 +391,18 @@ window.DESTINOS = [
     dica: "O centro histórico tem ladeiras e calçamento irregular. Para ir da Cidade Baixa à Cidade Alta, use o Elevador Lacerda ou o Plano Inclinado Gonçalves.",
     hoteis: [
       {
-        nome: "Pousada Casa do Largo",
-        tipo: "Pousada",
-        faixa: "$$",
-        desc: "Casarão restaurado no centro histórico, com pátio interno e café da manhã baiano.",
-        itens: ["Café da manhã", "Ar-condicionado", "Wi-Fi"]
+        nome: "Villa Bahia",
+        tipo: "Hotel",
+        faixa: "$$$",
+        desc: "Hotel no Pelourinho, ao lado da Igreja de São Francisco, com quartos decorados individualmente com antiguidades e artesanato.",
+        itens: ["Centro histórico", "Decoração com antiguidades"]
       },
       {
-        nome: "Hostel Ladeira Azul",
-        tipo: "Albergue",
+        nome: "Pousada do Baluarte",
+        tipo: "Pousada",
         faixa: "$",
-        desc: "Quartos compartilhados e privativos em prédio antigo, perto do Pelourinho.",
-        itens: ["Cozinha coletiva", "Wi-Fi"]
+        desc: "Pousada atrás da praça da igreja, em área residencial, descrita em guias como boa, bonita e barata.",
+        itens: ["Econômica", "Área residencial"]
       }
     ]
   },
@@ -432,18 +433,18 @@ window.DESTINOS = [
     dica: "Leve agasalhos mesmo fora do inverno e reserve a hospedagem com antecedência na alta temporada (julho e fim de ano).",
     hoteis: [
       {
-        nome: "Hotel Serra Alpina",
+        nome: "Hotel Casa da Montanha",
         tipo: "Hotel",
         faixa: "$$$",
-        desc: "Hotel de estilo europeu com café colonial, piscina aquecida e quartos com lareira.",
-        itens: ["Café colonial", "Piscina aquecida", "Lareira"]
+        desc: "Hotel na Avenida Borges de Medeiros, em estilo rústico-romântico, com spa, piscina interna, chá da tarde incluso e café da manhã reforçado.",
+        itens: ["Spa", "Piscina interna", "Chá da tarde", "Café da manhã"]
       },
       {
-        nome: "Pousada Pinheiro Antigo",
-        tipo: "Pousada",
-        faixa: "$$",
-        desc: "Pousada familiar perto do centro, com café colonial e estacionamento.",
-        itens: ["Café colonial", "Estacionamento"]
+        nome: "Hotel Vovó Carolina",
+        tipo: "Hotel",
+        faixa: "$",
+        desc: "Hotel na Avenida Borges de Medeiros, com piso e móveis de madeira, café da manhã com receitas de família e alguns quartos com varanda.",
+        itens: ["Café da manhã caseiro", "Varanda em alguns quartos"]
       }
     ]
   }

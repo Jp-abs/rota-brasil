@@ -126,7 +126,7 @@
         el("ul", { "class": "lista-fazer" }, d.fazer.map(function (t) { return el("li", { text: t }); })),
         el("p", { "class": "dica" }, [el("strong", { text: "Dica: " }), d.dica]),
         el("h3", { text: "Onde ficar" }),
-        el("p", { "class": "hint", text: "Exemplos fictícios, criados para este projeto acadêmico." }),
+        el("p", { "class": "hint", text: "Faixas de preço aproximadas. Confira valores e disponibilidade no site oficial de cada hospedagem." }),
         el("div", { "class": "hoteis" }, d.hoteis.map(montarHotel)),
         el("p", { "class": "dialogo-acoes" }, [
           el("a", { "class": "btn btn-accent", href: "#contato", "data-fechar": "1", text: "Falar com a gente sobre este destino" })
