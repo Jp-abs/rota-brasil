@@ -23,7 +23,7 @@ Projeto acadêmico de desenvolvimento web (HTML, CSS e JavaScript puros, sem fra
 | Abas de pesquisa | Painel com abas Destinos / Passeios / Hospedagem no topo (`.search-box`) |
 | Seção de contato com formulário | `#contato`, com validação em JavaScript |
 | Carrossel | Seção "Galeria de paisagens" (`#galeria`), um slide por destino |
-| Imagens | Pasta `img/` (5 fotografias JPEG e 5 ilustrações SVG, todas com texto alternativo) |
+| Imagens | Pasta `img/` (10 fotografias JPEG, todas com texto alternativo) |
 | Cartões explicativos | Seção "Como planejar sua viagem" (`#dicas`) |
 | Modo escuro/claro | Botão dentro da aba de acessibilidade |
 | Rodapé | `<footer class="site-footer">` |
@@ -48,11 +48,11 @@ rota-brasil/
     ├── amazonia.jpg
     ├── cidade-historica.jpg
     ├── pantanal.jpg
-    ├── lencois.svg
-    ├── foz.svg
-    ├── rio.svg
-    ├── salvador.svg
-    └── gramado.svg
+    ├── lencois.jpg
+    ├── foz.jpg
+    ├── rio.jpg
+    ├── salvador.jpg
+    └── gramado.jpg
 ```
 
 ## 3. Construção passo a passo
@@ -119,7 +119,7 @@ Razão mínima exigida pela WCAG 2.2 nível AA: **4,5:1** para texto normal, **3
 
 ## 5. Checklist WCAG aplicado
 
-- 1.1.1 Conteúdo não textual: todas as imagens têm `alt` descritivo (as ilustrações SVG dizem que são ilustrações).
+- 1.1.1 Conteúdo não textual: todas as imagens têm `alt` descritivo (descrevem o que aparece na foto).
 - 1.3.1 Informação e relações: HTML semântico, `label` ligado a `input`, listas de definição (`dl`) nas informações do destino.
 - 1.4.1 Uso de cor: erros trazem texto, não apenas cor.
 - 1.4.3 Contraste mínimo e 1.4.11 Contraste não textual: ver seção 4.
@@ -139,7 +139,7 @@ Esta lista é uma autoavaliação. Uma conformidade completa exige testes com le
 
 ## 6. Como adicionar um destino
 
-1. Salve a imagem na pasta `img/` (JPG, PNG ou SVG).
+1. Salve a imagem na pasta `img/` (de preferência JPG, com pelo menos 1200 px de largura).
 2. Abra `destinos.js`, copie um bloco `{ ... }` existente para o fim da lista e troque os textos. Os campos estão explicados no comentário no topo do arquivo.
 3. Mantenha `regiao`, `exp` e `orc` com os valores aceitos pelos filtros (por exemplo, `"Sul"`, `"natureza"` e `"$$"`).
 4. Abra `index.html` no navegador: o cartão, o slide da galeria e a janela de detalhes são criados automaticamente.
@@ -174,8 +174,7 @@ Depois, abra um *pull request* no GitHub e faça o *merge* na `main`.
 
 ## 8. Limitações conhecidas
 
-- As cinco fotografias originais foram fornecidas pelo autor apenas para fins educacionais. Antes de uso público, é preciso confirmar a origem e a licença de cada uma e incluir os créditos. A foto do Pantanal tem resolução baixa (739 × 415 px).
-- Os cinco destinos novos usam **ilustrações originais em SVG**, não fotografias. Podem ser trocadas por fotos reais ajustando o campo `img` em `destinos.js`.
+- As dez fotografias foram fornecidas pelo autor do projeto, apenas para fins educacionais. Antes de uso público, é preciso confirmar a origem e a licença de cada uma e incluir os créditos de autoria. Três têm resolução baixa e podem ficar borradas em telas grandes: Foz do Iguaçu (516 × 387 px), Pantanal (739 × 415 px) e Salvador (739 × 415 px).
 - Os **hotéis são reais**, escolhidos a partir de guias de viagem e blogs de turismo (não dos sites dos próprios hotéis). Algumas fontes são antigas. As faixas de preço ($, $$, $$$) são aproximadas e o projeto não mostra valores em reais. Confira dados, preços e disponibilidade nos sites oficiais antes de reservar. O projeto não tem vínculo com nenhuma das hospedagens.
 - As informações dos destinos (épocas, distâncias, atrações) são resumos gerais e devem ser conferidas em fontes oficiais antes de uma viagem real.
 - Formulários de contato, login e cadastro não enviam dados a nenhum servidor.
