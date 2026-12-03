@@ -1,31 +1,3 @@
-/* ==========================================================
-   Rota Brasil – Dados dos destinos
-   ----------------------------------------------------------
-   Este arquivo é a ÚNICA fonte de conteúdo dos cartões, da galeria
-   e da janela de detalhes. Para adicionar um destino, copie um dos
-   blocos abaixo, troque os textos e salve a imagem na pasta img/.
-
-   Campos:
-   - id          identificador sem espaços nem acentos
-   - nome        nome exibido (também usado na busca)
-   - local       estado(s)
-   - regiao      Norte | Nordeste | Centro-Oeste | Sudeste | Sul
-   - exp         praia | natureza | cultura   (filtro "Passeios")
-   - expRotulo   texto exibido na etiqueta do cartão
-   - orc         $ | $$ | $$$                (filtro "Hospedagem")
-   - img / alt   imagem e texto alternativo
-   - legenda     frase curta exibida na galeria
-   - resumo      texto curto do cartão
-   - sobre       parágrafo da janela de detalhes
-   - epocaCurta  resumo da melhor época (cartão)
-   - epoca, chegar, duracao, clima, fazer[], dica
-   - hoteis[]    nome, tipo, faixa, desc, itens[]
-
-   Os hotéis são hospedagens reais, escolhidas a partir de guias de
-   viagem. As faixas de preço ($, $$, $$$) são aproximadas: confira
-   preços, disponibilidade e dados atuais no site oficial de cada
-   hospedagem antes de reservar.
-   ========================================================== */
 window.DESTINOS = [
   {
     id: "noronha",
