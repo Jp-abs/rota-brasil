@@ -7,8 +7,6 @@
 3. [Construção passo a passo](#3-construção-passo-a-passo)
 4. [Paletas de cores e contraste](#4-paletas-de-cores-e-contraste)
 5. [Checklist WCAG aplicado](#5-checklist-wcag-aplicado)
-6. [Como adicionar um destino](#6-como-adicionar-um-destino)
-7. [Versionamento com GitHub](#7-versionamento-com-github)
 
 ## 1. Visão geral
 
@@ -131,41 +129,3 @@ Razão mínima exigida pela WCAG 2.2 nível AA: **4,5:1** para texto normal, **3
 - 3.1.1 Idioma da página: `lang="pt-BR"`.
 - 3.3.1 / 3.3.2 Identificação de erros e rótulos: mensagens específicas e rótulos visíveis.
 - 4.1.2 Nome, função, valor: ARIA nas abas, no carrossel, no painel retrátil e nos botões alternáveis.
-
-Esta lista é uma autoavaliação. Uma conformidade completa exige testes com leitores de tela (NVDA, VoiceOver) e com pessoas usuárias.
-
-## 6. Como adicionar um destino
-
-1. Salve a imagem na pasta `img/` (de preferência JPG, com pelo menos 1200 px de largura).
-2. Abra `destinos.js`, copie um bloco `{ ... }` existente para o fim da lista e troque os textos. Os campos estão explicados no comentário no topo do arquivo.
-3. Mantenha `regiao`, `exp` e `orc` com os valores aceitos pelos filtros (por exemplo, `"Sul"`, `"natureza"` e `"$$"`).
-4. Abra `index.html` no navegador: o cartão, o slide da galeria e a janela de detalhes são criados automaticamente.
-
-## 7. Versionamento com GitHub
-
-Histórico inicial do projeto:
-
-```bash
-git init
-git add index.html && git commit -m "feat: estrutura semântica da página inicial"
-git add style.css && git commit -m "feat: tokens de cor e tema claro/escuro"
-git add script.js img && git commit -m "feat: abas, filtro, carrossel e acessibilidade"
-git add login.html && git commit -m "feat: página de login"
-git add README.md && git commit -m "docs: README e análise de contraste"
-git branch -M main
-git remote add origin https://github.com/Jp-abs/rota-brasil.git
-git push -u origin main
-```
-
-Atualização com mais destinos, hotéis, cadastro e painel de acessibilidade retrátil:
-
-```bash
-git checkout -b feat/mais-destinos
-git add destinos.js img index.html login.html cadastro.html script.js style.css
-git commit -m "feat: mais destinos, hotéis, cadastro e painel de acessibilidade retrátil"
-git add README.md && git commit -m "docs: atualiza README"
-git push -u origin feat/mais-destinos
-```
-
-Depois, abra um *pull request* no GitHub e faça o *merge* na `main`.
-
