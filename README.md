@@ -1,7 +1,5 @@
 # Rota Brasil – Guia de turismo acessível
 
-Projeto acadêmico de desenvolvimento web (HTML, CSS e JavaScript puros, sem frameworks) que simula um guia de turismo pelo Brasil. O foco é **acessibilidade (WCAG 2.2 AA)**, **usabilidade (heurísticas de Nielsen)** e **escolha consciente de paletas de cores**.
-
 ## Sumário
 
 1. [Visão geral](#1-visão-geral)
