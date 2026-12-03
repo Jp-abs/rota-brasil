@@ -9,7 +9,6 @@
 5. [Checklist WCAG aplicado](#5-checklist-wcag-aplicado)
 6. [Como adicionar um destino](#6-como-adicionar-um-destino)
 7. [Versionamento com GitHub](#7-versionamento-com-github)
-8. [Limitações conhecidas](#8-limitações-conhecidas)
 
 ## 1. Visão geral
 
@@ -170,11 +169,3 @@ git push -u origin feat/mais-destinos
 
 Depois, abra um *pull request* no GitHub e faça o *merge* na `main`.
 
-## 8. Limitações conhecidas
-
-- As dez fotografias foram fornecidas pelo autor do projeto, apenas para fins educacionais. Antes de uso público, é preciso confirmar a origem e a licença de cada uma e incluir os créditos de autoria. Três têm resolução baixa e podem ficar borradas em telas grandes: Foz do Iguaçu (516 × 387 px), Pantanal (739 × 415 px) e Salvador (739 × 415 px).
-- Os **hotéis são reais**, escolhidos a partir de guias de viagem e blogs de turismo (não dos sites dos próprios hotéis). Algumas fontes são antigas. As faixas de preço ($, $$, $$$) são aproximadas e o projeto não mostra valores em reais. Confira dados, preços e disponibilidade nos sites oficiais antes de reservar. O projeto não tem vínculo com nenhuma das hospedagens.
-- As informações dos destinos (épocas, distâncias, atrações) são resumos gerais e devem ser conferidas em fontes oficiais antes de uma viagem real.
-- Formulários de contato, login e cadastro não enviam dados a nenhum servidor.
-- Os dados de e-mail e telefone são fictícios.
-- Não foram feitos testes com leitores de tela reais.
