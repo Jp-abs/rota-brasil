@@ -2,7 +2,7 @@
 :root {
   --font-size-base: 100%;
 
-  /* Modo claro: verde-floresta + âmbar escuro (todos os pares >= 6:1) */
+  /* Modo claro >= 6:1) */
   --bg: #ffffff;
   --surface: #f2f7f4;
   --surface-2: #dfeae4;
@@ -14,7 +14,7 @@
   --accent-contrast: #ffffff;
   --green: #14532d;
   --border: #bfd0c7;
-  --border-ui: #5b6e66; /* bordas de campos e botões: > 3:1 (WCAG 1.4.11) */
+  --border-ui: #5b6e66; 
   --focus: #5b21b6;
   --shadow: 0 4px 16px rgba(18, 32, 27, 0.12);
   --radius: 18px;
@@ -92,7 +92,7 @@ section { padding: 4.5rem 0; }
   border-radius: 6px;
 }
 
-/* Link "pular para o conteúdo" (WCAG 2.4.1) */
+/* Link "pular para o conteúdo" */
 .skip-link {
   position: absolute; left: 0.5rem; top: -4rem;
   background: var(--primary); color: var(--primary-contrast);
