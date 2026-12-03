@@ -1,12 +1,3 @@
-/* ==========================================================
-   Rota Brasil – Scripts
-   0. Conteúdo: cartões, galeria e janela de detalhes (dados em destinos.js)
-   1. Acessibilidade (painel retrátil, tema, contraste, fonte, animações)
-   2. Abas de pesquisa + filtro de cartões
-   3. Carrossel
-   4. Validação do formulário de contato
-   5. Login e criação de conta (simulados)
-   ========================================================== */
 (function () {
   "use strict";
 
