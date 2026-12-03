@@ -1,9 +1,4 @@
-/* ==========================================================
-   Rota Brasil – Folha de estilos (visual renovado)
-   Paleta, tipografia, layout responsivo, modo claro/escuro
-   ========================================================== */
-
-/* ---------- 1. Tokens de design (variáveis CSS) ---------- */
+/* ---------- 1. Tokens de design ---------- */
 :root {
   --font-size-base: 100%;
 
